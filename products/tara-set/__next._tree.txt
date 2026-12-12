@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/331t64i_aa4fc.css","style"]
+:HC["/",""]
+:HL["/media/films/intro.mp4","video",{"type":"video/mp4","media":"(min-aspect-ratio: 1/1)"}]
+:HL["/media/films/intro-portrait.mp4","video",{"type":"video/mp4","media":"(max-aspect-ratio: 1/1)"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"tara-set","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"products","h":262208,"c":"$Q2"}]]
+0:{"b":"IZksgm9Sm4ENTv2O8fIWX","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

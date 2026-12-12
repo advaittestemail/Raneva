@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/331t64i_aa4fc.css","style"]
+:HC["/",""]
+:HL["/media/films/intro.mp4","video",{"type":"video/mp4","media":"(min-aspect-ratio: 1/1)"}]
+:HL["/media/films/intro-portrait.mp4","video",{"type":"video/mp4","media":"(max-aspect-ratio: 1/1)"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"faq","h":64,"c":"$Q2"}]]
+0:{"b":"IZksgm9Sm4ENTv2O8fIWX","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

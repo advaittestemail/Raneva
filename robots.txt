@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /wishlist/
+Disallow: /account/
+
+Sitemap: https://raneva.vercel.app/sitemap.xml
